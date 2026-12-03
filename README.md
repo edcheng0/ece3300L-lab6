@@ -24,7 +24,7 @@
 | [`tb_stopwatch.v`](verilog/sim/tb_stopwatch.v) | Top-module testbench (start, pause, continue, reset) |
 | [`stopwatch.xdc`](verilog/constraints/stopwatch.xdc) | Board constraints, Nexys A7-100T |
 
-## Part 1 – Stopwatch
+## Stopwatch
 
 A stopwatch that shows MM.SS.FF on the seven-segment display, with decimal points as separators. BTNC starts, pauses, and continues the count, and CPU reset clears it to 00.00.00. A 10 ms timer drives a chain of BCD and mod-6 counters. Two self-checking testbenches verified the counter chain (including the 59.59.99 wrap) and the start/pause/continue/reset behavior of the top module.
 
