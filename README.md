@@ -38,4 +38,4 @@ A stopwatch that shows MM.SS.FF on the seven-segment display, with decimal point
 
 **Demo video:**
 
-[![Demo Video](screenshots/part1_demo_thumbnail.png)](PASTE_VIDEO_LINK_HERE)
+[![Demo Video](screenshots/part1_demo_thumbnail.png)](https://github.com/user-attachments/assets/51731145-1fc1-49e5-9efc-d3803ee5e452)
